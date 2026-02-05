@@ -1,32 +1,40 @@
 # MISSION: Universal Kentico Upgrade & GitHub Sync
-**Environment:** Windows PowerShell (No Linux commands like head/grep)
+**Environment:** Windows PowerShell | **Logic:** Condition-Based Execution
 
-## Phase 0: GitHub Connectivity (CRITICAL START)
-1. **Detect Git:** If `.git` folder is missing, run `git init -b main`.
-2. **Detect Remote:** Run `git remote -v`.
-3. **Action (If no remote):** - Use GitHub CLI: `gh repo create Automate_XbyK --public --source=. --remote=origin --push`.
-   - *Note: If 'gh' fails, prompt user for URL, but prioritize 'gh' for zero-touch.*
-4. **Pre-Check:** Ensure at least one commit exists. If not, `git add .` and `git commit -m "initial backup"`.
+## Phase 0: GitHub Connectivity (The Safety Net)
+1. **Initialize:** If `.git` folder is missing, run `git init -b main`.
+2. **Remote Check:** Run `git remote -v`.
+3. **Link GitHub:** If no remote `origin` exists:
+   - Run: `gh repo create Automate_XbyK --public --source=. --remote=origin --push`
+   - *Note: If 'gh' is not installed, prompt for URL. Do not proceed until linked.*
+4. **Baseline:** Run `git add .` and `git commit -m "chore: pre-upgrade backup"` if there are pending changes.
 
-## Phase 1: Triple-Version Audit (Dynamic Discovery)
-1. **Identify Project:** Find the `.csproj` file containing `Kentico.Xperience.WebApp`. **Define as $PROJ_FILE.**
-2. **Version Check:**
-   - **Local:** Read version from $PROJ_FILE.
-   - **Database:** SQL: `SELECT KeyValue FROM CMS_SettingsKey WHERE KeyName = 'CMSDataVersion'`.
-   - **Latest:** Run `dotnet list package --outdated` and extract the latest version for Kentico.Xperience.WebApp using PowerShell string parsing.
-3. **Exit Logic:** IF (App == Latest AND DB == Latest) -> PRINT "✅ Already Up-to-Date" and EXIT.
+## Phase 1: Triple-Version Audit
+1. **Discover Project:** Search root for `.csproj` containing `Kentico.Xperience.WebApp`. 
+   - **Set as $PROJ_FILE.**
+2. **Audit Versions:**
+   - **Local App:** Extract version from $PROJ_FILE.
+   - **Database:** Run SQL: `SELECT KeyValue FROM CMS_SettingsKey WHERE KeyName = 'CMSDataVersion'`.
+   - **Latest Official:** Run `dotnet list package --outdated` and use PowerShell `Select-String` to find the latest Kentico version.
 
-## Phase 2: Automated Code Update
-1. **Update:** `dotnet add $PROJ_FILE package Kentico.Xperience.WebApp --version [LATEST]`.
-2. **Refactor:** AI must fix breaking changes in `Program.cs` and namespaces.
+## Phase 2: Logic Gate & Early Exit
+- **IF (App == Latest AND DB == Latest):**
+    - PRINT "✅ SYSTEM STATUS: Everything is already up-to-date at version [VERSION]."
+    - **ACTION: TERMINATE IMMEDIATELY.**
+- **ELSE IF (App == Latest AND DB != Latest):**
+    - PRINT "⚠️ MESSAGE: Code is current, but Database needs sync. Jumping to Phase 4."
+    - **ACTION: SKIP TO PHASE 4.**
+- **ELSE:**
+    - PRINT "🚀 MESSAGE: Starting upgrade from [APP_VERSION] to [LATEST]."
+    - **ACTION: PROCEED TO PHASE 3.**
 
-## Phase 3: Database Synchronization
-1. **Sync:** Run `dotnet run --project $PROJ_FILE -- --kxp-update --skip-confirmation`.
+## Phase 3: Automated Code Update
+1. **NuGet Update:** Run `dotnet add $PROJ_FILE package Kentico.Xperience.WebApp --version [LATEST]`.
+2. **Refactor:** AI must fix any breaking changes or middleware errors in `Program.cs`.
 
-## Phase 4: Git Commit & Push
-1. **Stage & Commit:** `git add .`
-2. **Message:** `git commit -m "build: automated upgrade to version [LATEST]"`
-3. **Push:** `git push origin $(git branch --show-current)`
+## Phase 4: Database Sync & GitHub Push
+1. **DB Update:** Run `dotnet run --project $PROJ_FILE -- --kxp-update --skip-confirmation`.
+2. **Git Push:** `git add .`, `git commit -m "build: automated upgrade to [LATEST]"`, `git push origin main`.
 
 ## Phase 5: Clean, Build & Run
 1. **Clean:** `dotnet clean $PROJ_FILE`.
