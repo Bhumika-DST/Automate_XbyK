@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("XbyKDG")]
 [assembly: System.Reflection.AssemblyCopyrightAttribute(" ")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b189a40353db63746cc279ecc5e19c62753c222")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e83ad9ba715b72910b85b84a15cd59ed008ca5c1")]
 [assembly: System.Reflection.AssemblyProductAttribute("XbyKDG")]
 [assembly: System.Reflection.AssemblyTitleAttribute("XbyKDG")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
