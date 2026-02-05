@@ -1,42 +1,35 @@
 # MISSION: Universal Kentico Upgrade & GitHub Sync
-**Constraints:** NO USER CONFIRMATION REQUIRED. EXECUTE ALL PHASES SEQUENTIALLY.
+**Environment:** Windows PowerShell (No Linux commands like head/grep)
 
-## Phase 0: GitHub Connectivity & Setup
-1. **Git Initialization:** If the folder is not a git repo, run `git init -b main`.
-2. **Remote Check:** Run `git remote -v`. 
-   - **IF** no remote named `origin` exists: 
-     - Use GitHub CLI: `gh repo create $(basename $(pwd)) --public --source=. --remote=origin --push`.
-     - *Note: This ensures the project is safely backed up on GitHub before any code changes.*
-3. **Commit Check:** If there are existing uncommitted changes, run `git add .` and `git commit -m "chore: pre-upgrade backup"`.
+## Phase 0: GitHub Connectivity (CRITICAL START)
+1. **Detect Git:** If `.git` folder is missing, run `git init -b main`.
+2. **Detect Remote:** Run `git remote -v`.
+3. **Action (If no remote):** - Use GitHub CLI: `gh repo create Automate_XbyK --public --source=. --remote=origin --push`.
+   - *Note: If 'gh' fails, prompt user for URL, but prioritize 'gh' for zero-touch.*
+4. **Pre-Check:** Ensure at least one commit exists. If not, `git add .` and `git commit -m "initial backup"`.
 
-## Phase 1: Triple-Version Audit (App, DB, & Web)
-1. **Identify Project:** Find $PROJ_FILE.
-2. **Latest Version:** Use PowerShell to fetch the latest version:
-   - Command: `(dotnet list package --outdated | Select-String "Kentico.Xperience.WebApp").ToString()`
-   - *Note: Do NOT use 'head' or 'grep'. Use 'Select-String' or 'Select-Object -First 20'.*
-3. **Condition Logic:**
-   - **CASE A (Fully Updated):** IF (App == Latest AND DB == Latest):
-     - PRINT: "✅ SYSTEM STATUS: Already up-to-date at version [VERSION]."
-     - ACTION: EXIT IMMEDIATELY.
-   - **CASE B (App Updated, DB Lagging):** IF (App == Latest AND DB != Latest):
-     - PRINT: "⚠️ MESSAGE: Code is current, but Database needs sync."
-     - ACTION: JUMP TO PHASE 3.
-   - **CASE C (Full Upgrade Required):** IF (App != Latest):
-     - PRINT: "🚀 MESSAGE: Starting upgrade from [APP_VERSION] to [LATEST]."
-     - ACTION: PROCEED TO PHASE 2.
+## Phase 1: Triple-Version Audit (Dynamic Discovery)
+1. **Identify Project:** Find the `.csproj` file containing `Kentico.Xperience.WebApp`. **Define as $PROJ_FILE.**
+2. **Version Check:**
+   - **Local:** Read version from $PROJ_FILE.
+   - **Database:** SQL: `SELECT KeyValue FROM CMS_SettingsKey WHERE KeyName = 'CMSDataVersion'`.
+   - **Latest:** Run `dotnet list package --outdated` and extract the latest version for Kentico.Xperience.WebApp using PowerShell string parsing.
+3. **Exit Logic:** IF (App == Latest AND DB == Latest) -> PRINT "✅ Already Up-to-Date" and EXIT.
 
 ## Phase 2: Automated Code Update
-1. **Update:** Run `dotnet add $PROJ_FILE package Kentico.Xperience.WebApp --version [LATEST]`.
-2. **Sync Admin:** Run `dotnet add $PROJ_FILE package Kentico.Xperience.Admin --version [LATEST]`.
+1. **Update:** `dotnet add $PROJ_FILE package Kentico.Xperience.WebApp --version [LATEST]`.
+2. **Refactor:** AI must fix breaking changes in `Program.cs` and namespaces.
 
 ## Phase 3: Database Synchronization
-1. **Sync Command:** Run `dotnet run --project $PROJ_FILE -- --kxp-update --skip-confirmation`.
+1. **Sync:** Run `dotnet run --project $PROJ_FILE -- --kxp-update --skip-confirmation`.
 
-## Phase 4: Final Git Push
-1. **Commit:** `git add .` && `git commit -m "build: automated upgrade to version [LATEST]"`
-2. **Push:** `git push origin $(git branch --show-current)`.
+## Phase 4: Git Commit & Push
+1. **Stage & Commit:** `git add .`
+2. **Message:** `git commit -m "build: automated upgrade to version [LATEST]"`
+3. **Push:** `git push origin $(git branch --show-current)`
 
 ## Phase 5: Clean, Build & Run
-1. **Clean:** Run `dotnet clean $PROJ_FILE`.
-2. **Build:** Run `dotnet build $PROJ_FILE -v minimal`.
-3. **Run:** Run `dotnet run --project $PROJ_FILE`.
+1. **Clean:** `dotnet clean $PROJ_FILE`.
+2. **Build:** `dotnet build $PROJ_FILE -v minimal`.
+3. **Run:** `dotnet run --project $PROJ_FILE`.
+4. **Browser:** Open browser to `applicationUrl` from `launchSettings.json`.
