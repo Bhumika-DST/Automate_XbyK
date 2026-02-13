@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("XbyKDG")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5bed738f3e6995dccb234a25e0a79ed03410e61c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+51dd59698f20a508d0aaff393093c8620c86703b")]
 [assembly: System.Reflection.AssemblyProductAttribute("XbyKDG")]
 [assembly: System.Reflection.AssemblyTitleAttribute("XbyKDG")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
