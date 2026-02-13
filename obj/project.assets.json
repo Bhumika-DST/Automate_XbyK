@@ -842,11 +842,11 @@
           "lib/net8.0/Kentico.Aira.Model.dll": {}
         }
       },
-      "Kentico.Xperience.Admin/31.1.1": {
+      "Kentico.Xperience.Admin/31.1.2": {
         "type": "package",
         "dependencies": {
           "Kentico.Aira.Client": "4.0.0",
-          "Kentico.Xperience.WebApp": "[31.1.1]",
+          "Kentico.Xperience.WebApp": "[31.1.2]",
           "Microsoft.AspNetCore.SpaServices.Extensions": "8.0.22",
           "Microsoft.Extensions.FileProviders.Embedded": "8.0.22",
           "Microsoft.SemanticKernel": "1.68.0",
@@ -891,11 +891,11 @@
           "build/Kentico.Xperience.Admin.targets": {}
         }
       },
-      "Kentico.Xperience.AzureStorage/31.1.1": {
+      "Kentico.Xperience.AzureStorage/31.1.2": {
         "type": "package",
         "dependencies": {
           "Azure.Storage.Blobs": "12.26.0",
-          "Kentico.Xperience.Core": "31.1.1",
+          "Kentico.Xperience.Core": "31.1.2",
           "Newtonsoft.Json": "13.0.3",
           "System.IO.Hashing": "9.0.11"
         },
@@ -910,7 +910,7 @@
           }
         }
       },
-      "Kentico.Xperience.Core/31.1.1": {
+      "Kentico.Xperience.Core/31.1.2": {
         "type": "package",
         "dependencies": {
           "AngleSharp": "0.17.1",
@@ -1158,10 +1158,10 @@
           }
         }
       },
-      "Kentico.Xperience.ImageProcessing/31.1.1": {
+      "Kentico.Xperience.ImageProcessing/31.1.2": {
         "type": "package",
         "dependencies": {
-          "Kentico.Xperience.Core": "31.1.1",
+          "Kentico.Xperience.Core": "31.1.2",
           "SkiaSharp": "3.119.1",
           "SkiaSharp.NativeAssets.Linux.NoDependencies": "3.119.1"
         },
@@ -1176,14 +1176,14 @@
           }
         }
       },
-      "Kentico.Xperience.WebApp/31.1.1": {
+      "Kentico.Xperience.WebApp/31.1.2": {
         "type": "package",
         "dependencies": {
           "CommandLineParser": "2.9.1",
           "HotChocolate.AspNetCore": "15.0.3",
           "HotChocolate.Data": "15.0.3",
           "HtmlSanitizer": "9.0.889",
-          "Kentico.Xperience.Core": "[31.1.1]",
+          "Kentico.Xperience.Core": "[31.1.2]",
           "Microsoft.AspNetCore.Components": "8.0.22",
           "Microsoft.Extensions.Caching.Memory": "8.0.1",
           "Microsoft.Extensions.FileProviders.Embedded": "8.0.22"
@@ -3899,17 +3899,17 @@
         "lib/net8.0/Kentico.Aira.Model.dll"
       ]
     },
-    "Kentico.Xperience.Admin/31.1.1": {
-      "sha512": "3ZBPaVTSrwVymUOGZCV+PBG2ZaN1vqzNPjrADti02SKu49c+MntHcn7cxcqoMIRDWtp5PWrPlf6GsoX+KfaZIA==",
+    "Kentico.Xperience.Admin/31.1.2": {
+      "sha512": "iktK48Y7TZ9xPp/OkQC9P6jMWRU5qpmE97o630SWiz6fSU/o/ZH4T4CV/3iG9Q+LaIyDfv4wwusqptA4FtSP4g==",
       "type": "package",
-      "path": "kentico.xperience.admin/31.1.1",
+      "path": "kentico.xperience.admin/31.1.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "Icon.png",
         "LicenseAgreement.txt",
         "build/Kentico.Xperience.Admin.targets",
-        "kentico.xperience.admin.31.1.1.nupkg.sha512",
+        "kentico.xperience.admin.31.1.2.nupkg.sha512",
         "kentico.xperience.admin.nuspec",
         "lib/net8.0/Kentico.Xperience.Admin.Base.dll",
         "lib/net8.0/Kentico.Xperience.Admin.Base.xml",
@@ -3923,25 +3923,25 @@
         "lib/net8.0/Kentico.Xperience.Admin.Websites.xml"
       ]
     },
-    "Kentico.Xperience.AzureStorage/31.1.1": {
-      "sha512": "KsZoBx7PWqQFVq4tQ/yq0C2zckYYMeTqfK2GnPGqTWGTZK9j+oDKoLM4xngLdYcdGuzlNM0Tn1XHi0TFsfaLZA==",
+    "Kentico.Xperience.AzureStorage/31.1.2": {
+      "sha512": "0KVzo78Gvz6GWa/XdKM5lFKRZlfk68Kdtty8C55T8JKkJtO0NxZ13xTw9m6KEpNuvJwBwutCOOlMqk/lqu/usQ==",
       "type": "package",
-      "path": "kentico.xperience.azurestorage/31.1.1",
+      "path": "kentico.xperience.azurestorage/31.1.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "Icon.png",
         "LicenseAgreement.txt",
-        "kentico.xperience.azurestorage.31.1.1.nupkg.sha512",
+        "kentico.xperience.azurestorage.31.1.2.nupkg.sha512",
         "kentico.xperience.azurestorage.nuspec",
         "lib/net8.0/Kentico.Xperience.AzureStorage.dll",
         "lib/net8.0/Kentico.Xperience.AzureStorage.xml"
       ]
     },
-    "Kentico.Xperience.Core/31.1.1": {
-      "sha512": "eQgzVCck+NEX/plK3uH2HfO5Swi5vZ9Ql+0H4mD1p6UMTvjNH5YEi4GNpDSRdGOOijB/wIkSPlEx+A3FhPVVQg==",
+    "Kentico.Xperience.Core/31.1.2": {
+      "sha512": "tSKAAzOsEIn6PuXUhwgYn1It7v4MQrunrDnKCsEF7t8FvPB/8uwlyhAcS/w5HIR422v3rTb7xTiDulDwQmr5mw==",
       "type": "package",
-      "path": "kentico.xperience.core/31.1.1",
+      "path": "kentico.xperience.core/31.1.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -3949,7 +3949,7 @@
         "LicenseAgreement.txt",
         "analyzers/dotnet/cs/Kentico.Xperience.Analyzers.CodeFixes.dll",
         "analyzers/dotnet/cs/Kentico.Xperience.Analyzers.dll",
-        "kentico.xperience.core.31.1.1.nupkg.sha512",
+        "kentico.xperience.core.31.1.2.nupkg.sha512",
         "kentico.xperience.core.nuspec",
         "lib/net8.0/CMS.Activities.dll",
         "lib/net8.0/CMS.Activities.xml",
@@ -4027,25 +4027,25 @@
         "lib/net8.0/CMS.Workspaces.xml"
       ]
     },
-    "Kentico.Xperience.ImageProcessing/31.1.1": {
-      "sha512": "QiTBptETs+cN07+VQm6u1TBoU29Sv/0CGCKB1IHhxQ0+RLra9lBZx1b6vcQ17OfKamNXjtIh1MLKCuSoKtMh4Q==",
+    "Kentico.Xperience.ImageProcessing/31.1.2": {
+      "sha512": "NyTD+azmYAVoxcbNslPhKT4y6RMaO9ch4cJL+Y6GI4cgNjJjXmoImvsBhUlgiLLy5kPK+Nhx5kxOSx3N5W/mHg==",
       "type": "package",
-      "path": "kentico.xperience.imageprocessing/31.1.1",
+      "path": "kentico.xperience.imageprocessing/31.1.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
         "Icon.png",
         "LicenseAgreement.txt",
-        "kentico.xperience.imageprocessing.31.1.1.nupkg.sha512",
+        "kentico.xperience.imageprocessing.31.1.2.nupkg.sha512",
         "kentico.xperience.imageprocessing.nuspec",
         "lib/net8.0/Kentico.Xperience.ImageProcessing.dll",
         "lib/net8.0/Kentico.Xperience.ImageProcessing.xml"
       ]
     },
-    "Kentico.Xperience.WebApp/31.1.1": {
-      "sha512": "RLuWH3bIPerfG00DK2a5fjHGC8PvBN3T3Ky3lP7o5hfzQGVipYcarNfybmhYdW2aJMudptoWoz6cT/qRLvWM7w==",
+    "Kentico.Xperience.WebApp/31.1.2": {
+      "sha512": "tv/1ka9d8u5nLZ54BqpEdHewhzg4jJfp5fSt575dVncqyaqjsfDtps79DyZHAn/KJtUuWvzMikLfiD9iOWuVXA==",
       "type": "package",
-      "path": "kentico.xperience.webapp/31.1.1",
+      "path": "kentico.xperience.webapp/31.1.2",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -4058,7 +4058,7 @@
         "buildMultiTargeting/Kentico.Xperience.WebApp.props",
         "buildTransitive/Kentico.Content.Web.Rcl.props",
         "buildTransitive/Kentico.Xperience.WebApp.props",
-        "kentico.xperience.webapp.31.1.1.nupkg.sha512",
+        "kentico.xperience.webapp.31.1.2.nupkg.sha512",
         "kentico.xperience.webapp.nuspec",
         "lib/net8.0/Kentico.AspNetCore.Platform.dll",
         "lib/net8.0/Kentico.AspNetCore.Platform.xml",
@@ -6658,10 +6658,10 @@
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "kentico.xperience.admin >= 31.1.1",
-      "kentico.xperience.azurestorage >= 31.1.1",
-      "kentico.xperience.imageprocessing >= 31.1.1",
-      "kentico.xperience.webapp >= 31.1.1"
+      "kentico.xperience.admin >= 31.1.2",
+      "kentico.xperience.azurestorage >= 31.1.2",
+      "kentico.xperience.imageprocessing >= 31.1.2",
+      "kentico.xperience.webapp >= 31.1.2"
     ]
   },
   "packageFolders": {
@@ -6716,19 +6716,19 @@
         "dependencies": {
           "kentico.xperience.admin": {
             "target": "Package",
-            "version": "[31.1.1, )"
+            "version": "[31.1.2, )"
           },
           "kentico.xperience.azurestorage": {
             "target": "Package",
-            "version": "[31.1.1, )"
+            "version": "[31.1.2, )"
           },
           "kentico.xperience.imageprocessing": {
             "target": "Package",
-            "version": "[31.1.1, )"
+            "version": "[31.1.2, )"
           },
           "kentico.xperience.webapp": {
             "target": "Package",
-            "version": "[31.1.1, )"
+            "version": "[31.1.2, )"
           }
         },
         "imports": [

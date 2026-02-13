@@ -8,10 +8,10 @@
     ".NETCoreApp,Version=v8.0": {
       "XbyKDG/1.0.0": {
         "dependencies": {
-          "Kentico.Xperience.Admin": "31.1.1",
-          "Kentico.Xperience.AzureStorage": "31.1.1",
-          "Kentico.Xperience.ImageProcessing": "31.1.1",
-          "Kentico.Xperience.WebApp": "31.1.1"
+          "Kentico.Xperience.Admin": "31.1.2",
+          "Kentico.Xperience.AzureStorage": "31.1.2",
+          "Kentico.Xperience.ImageProcessing": "31.1.2",
+          "Kentico.Xperience.WebApp": "31.1.2"
         },
         "runtime": {
           "XbyKDG.dll": {}
@@ -602,10 +602,10 @@
           }
         }
       },
-      "Kentico.Xperience.Admin/31.1.1": {
+      "Kentico.Xperience.Admin/31.1.2": {
         "dependencies": {
           "Kentico.Aira.Client": "4.0.0",
-          "Kentico.Xperience.WebApp": "31.1.1",
+          "Kentico.Xperience.WebApp": "31.1.2",
           "Microsoft.AspNetCore.SpaServices.Extensions": "8.0.22",
           "Microsoft.Extensions.FileProviders.Embedded": "8.0.22",
           "Microsoft.SemanticKernel": "1.68.0",
@@ -614,42 +614,42 @@
         },
         "runtime": {
           "lib/net8.0/Kentico.Xperience.Admin.Base.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.DigitalCommerce.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.DigitalMarketing.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.Headless.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.Websites.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           }
         }
       },
-      "Kentico.Xperience.AzureStorage/31.1.1": {
+      "Kentico.Xperience.AzureStorage/31.1.2": {
         "dependencies": {
           "Azure.Storage.Blobs": "12.26.0",
-          "Kentico.Xperience.Core": "31.1.1",
+          "Kentico.Xperience.Core": "31.1.2",
           "Newtonsoft.Json": "13.0.3",
           "System.IO.Hashing": "9.0.11"
         },
         "runtime": {
           "lib/net8.0/Kentico.Xperience.AzureStorage.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           }
         }
       },
-      "Kentico.Xperience.Core/31.1.1": {
+      "Kentico.Xperience.Core/31.1.2": {
         "dependencies": {
           "AngleSharp": "0.17.1",
           "Kentico.Aira.Client": "4.0.0",
@@ -668,231 +668,231 @@
         },
         "runtime": {
           "lib/net8.0/CMS.Activities.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Aira.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Automation.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Base.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Commerce.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.ContactManagement.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.ContentEngine.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.ContentSynchronization.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.ContentWorkflowEngine.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.ContinuousIntegration.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Core.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.CustomerJourneys.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.DataEngine.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.DataProtection.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.DbDataManager.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.EmailEngine.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.EmailMarketing.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.EventLog.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.FormEngine.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Globalization.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Headless.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Helpers.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.IO.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.LicenseProvider.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.MacroEngine.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.MediaLibrary.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Membership.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.MigrationUtility.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Modules.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Notifications.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.OnlineForms.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.OnlineMarketing.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Routing.Web.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Scheduler.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.WebFarmSync.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Websites.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/CMS.Workspaces.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           }
         }
       },
-      "Kentico.Xperience.ImageProcessing/31.1.1": {
+      "Kentico.Xperience.ImageProcessing/31.1.2": {
         "dependencies": {
-          "Kentico.Xperience.Core": "31.1.1",
+          "Kentico.Xperience.Core": "31.1.2",
           "SkiaSharp": "3.119.1",
           "SkiaSharp.NativeAssets.Linux.NoDependencies": "3.119.1"
         },
         "runtime": {
           "lib/net8.0/Kentico.Xperience.ImageProcessing.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           }
         }
       },
-      "Kentico.Xperience.WebApp/31.1.1": {
+      "Kentico.Xperience.WebApp/31.1.2": {
         "dependencies": {
           "CommandLineParser": "2.9.1",
           "HotChocolate.AspNetCore": "15.0.3",
           "HotChocolate.Data": "15.0.3",
           "HtmlSanitizer": "9.0.889",
-          "Kentico.Xperience.Core": "31.1.1",
+          "Kentico.Xperience.Core": "31.1.2",
           "Microsoft.AspNetCore.Components": "8.0.22",
           "Microsoft.Extensions.Caching.Memory": "8.0.1",
           "Microsoft.Extensions.FileProviders.Embedded": "8.0.22"
         },
         "runtime": {
           "lib/net8.0/Kentico.AspNetCore.Platform.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Content.Web.Mvc.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Content.Web.Rcl.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Membership.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.OnlineMarketing.Web.Mvc.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.VisualBuilderComponents.Rcl.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Web.Mvc.Proxies.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Web.Mvc.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.Base.Shared.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.DigitalCommerce.Shared.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.DigitalMarketing.Shared.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Admin.Websites.Shared.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           },
           "lib/net8.0/Kentico.Xperience.Headless.dll": {
-            "assemblyVersion": "31.1.1.0",
-            "fileVersion": "31.1.1.23076"
+            "assemblyVersion": "31.1.2.0",
+            "fileVersion": "31.1.2.25104"
           }
         }
       },
@@ -2227,40 +2227,40 @@
       "path": "kentico.aira.client/4.0.0",
       "hashPath": "kentico.aira.client.4.0.0.nupkg.sha512"
     },
-    "Kentico.Xperience.Admin/31.1.1": {
+    "Kentico.Xperience.Admin/31.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-3ZBPaVTSrwVymUOGZCV+PBG2ZaN1vqzNPjrADti02SKu49c+MntHcn7cxcqoMIRDWtp5PWrPlf6GsoX+KfaZIA==",
-      "path": "kentico.xperience.admin/31.1.1",
-      "hashPath": "kentico.xperience.admin.31.1.1.nupkg.sha512"
+      "sha512": "sha512-iktK48Y7TZ9xPp/OkQC9P6jMWRU5qpmE97o630SWiz6fSU/o/ZH4T4CV/3iG9Q+LaIyDfv4wwusqptA4FtSP4g==",
+      "path": "kentico.xperience.admin/31.1.2",
+      "hashPath": "kentico.xperience.admin.31.1.2.nupkg.sha512"
     },
-    "Kentico.Xperience.AzureStorage/31.1.1": {
+    "Kentico.Xperience.AzureStorage/31.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-KsZoBx7PWqQFVq4tQ/yq0C2zckYYMeTqfK2GnPGqTWGTZK9j+oDKoLM4xngLdYcdGuzlNM0Tn1XHi0TFsfaLZA==",
-      "path": "kentico.xperience.azurestorage/31.1.1",
-      "hashPath": "kentico.xperience.azurestorage.31.1.1.nupkg.sha512"
+      "sha512": "sha512-0KVzo78Gvz6GWa/XdKM5lFKRZlfk68Kdtty8C55T8JKkJtO0NxZ13xTw9m6KEpNuvJwBwutCOOlMqk/lqu/usQ==",
+      "path": "kentico.xperience.azurestorage/31.1.2",
+      "hashPath": "kentico.xperience.azurestorage.31.1.2.nupkg.sha512"
     },
-    "Kentico.Xperience.Core/31.1.1": {
+    "Kentico.Xperience.Core/31.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-eQgzVCck+NEX/plK3uH2HfO5Swi5vZ9Ql+0H4mD1p6UMTvjNH5YEi4GNpDSRdGOOijB/wIkSPlEx+A3FhPVVQg==",
-      "path": "kentico.xperience.core/31.1.1",
-      "hashPath": "kentico.xperience.core.31.1.1.nupkg.sha512"
+      "sha512": "sha512-tSKAAzOsEIn6PuXUhwgYn1It7v4MQrunrDnKCsEF7t8FvPB/8uwlyhAcS/w5HIR422v3rTb7xTiDulDwQmr5mw==",
+      "path": "kentico.xperience.core/31.1.2",
+      "hashPath": "kentico.xperience.core.31.1.2.nupkg.sha512"
     },
-    "Kentico.Xperience.ImageProcessing/31.1.1": {
+    "Kentico.Xperience.ImageProcessing/31.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-QiTBptETs+cN07+VQm6u1TBoU29Sv/0CGCKB1IHhxQ0+RLra9lBZx1b6vcQ17OfKamNXjtIh1MLKCuSoKtMh4Q==",
-      "path": "kentico.xperience.imageprocessing/31.1.1",
-      "hashPath": "kentico.xperience.imageprocessing.31.1.1.nupkg.sha512"
+      "sha512": "sha512-NyTD+azmYAVoxcbNslPhKT4y6RMaO9ch4cJL+Y6GI4cgNjJjXmoImvsBhUlgiLLy5kPK+Nhx5kxOSx3N5W/mHg==",
+      "path": "kentico.xperience.imageprocessing/31.1.2",
+      "hashPath": "kentico.xperience.imageprocessing.31.1.2.nupkg.sha512"
     },
-    "Kentico.Xperience.WebApp/31.1.1": {
+    "Kentico.Xperience.WebApp/31.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-RLuWH3bIPerfG00DK2a5fjHGC8PvBN3T3Ky3lP7o5hfzQGVipYcarNfybmhYdW2aJMudptoWoz6cT/qRLvWM7w==",
-      "path": "kentico.xperience.webapp/31.1.1",
-      "hashPath": "kentico.xperience.webapp.31.1.1.nupkg.sha512"
+      "sha512": "sha512-tv/1ka9d8u5nLZ54BqpEdHewhzg4jJfp5fSt575dVncqyaqjsfDtps79DyZHAn/KJtUuWvzMikLfiD9iOWuVXA==",
+      "path": "kentico.xperience.webapp/31.1.2",
+      "hashPath": "kentico.xperience.webapp.31.1.2.nupkg.sha512"
     },
     "Magick.NET-Q8-AnyCPU/14.10.2": {
       "type": "package",
